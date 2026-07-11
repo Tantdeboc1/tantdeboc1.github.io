@@ -3,9 +3,10 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "PENDIENTE_PACKAGE_ID",
+      "package_name": "io.github.tantdeboc1.hanyupath",
       "sha256_cert_fingerprints": [
-        "PENDIENTE_HUELLA_SHA256_DE_PLAY"
+        "B7:16:DD:FB:5B:A7:06:0A:F0:85:A7:7B:32:8F:FE:DD:70:00:62:39:02:FE:B8:6A:4B:B8:05:A0:3A:E0:AD:3E",
+        "0E:24:AD:A6:D4:66:9D:C8:95:61:DD:23:F6:A8:C6:05:AC:2D:57:06:CD:CC:53:AB:58:53:AF:97:75:F6:23:F7"
       ]
     }
   }
